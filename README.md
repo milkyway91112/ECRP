@@ -1,3 +1,4 @@
+#ECRP
 # ECRP — Community Ride-Sharing Platform
 
 A mobile-responsive web platform for community-based voluntary ride-sharing. Drivers with empty seats offer rides along their daily routes; passengers request pickups along those routes. No payments are processed — drivers earn a **Service Score** for verified trip completions.
