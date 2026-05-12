@@ -1,3 +1,7 @@
+/**
+ * ECRP (Ethiopian Community Ride-sharing Platform)
+ * Community-based voluntary ride-sharing system built with Next.js.
+ */
 #ECRP
 # ECRP — Community Ride-Sharing Platform
 
@@ -24,6 +28,8 @@ A mobile-responsive web platform for community-based voluntary ride-sharing. Dri
 ECRP is built as a **Next.js full-stack monolith** using the App Router. The server handles authentication, business logic, database access, and real-time event triggering — all within a single deployable unit.
 
 ```
+// App Router pages responsible for authentication, onboarding,
+// trip management, realtime tracking, and admin operations.
 Browser (React 19)
     │
     ├── App Router Pages  (/app)
